@@ -8,6 +8,10 @@
     "start": "node src/server.js",
     "test": "jest --runInBand"
   },
+  "jest": {
+    "testEnvironment": "node",
+    "setupFilesAfterEnv": ["<rootDir>/tests/setup.js"]
+  },
   "keywords": [],
   "author": "",
   "license": "ISC",
